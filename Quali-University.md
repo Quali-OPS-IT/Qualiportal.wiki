@@ -1,1 +1,1 @@
-# Welcome to the Qualiportal wiki!
+# Welcome to the University!
