@@ -19,7 +19,9 @@ When the video concludes, click continue in the top right to answer a couple que
 Pitch Deck Part 2: Conclude your review of the Quali Overview Pitch deck by watching the video below.  
 [Pitch Deck Part 2](https://youtu.be/3IMH-S2pa2Q)
 
-# Record Your Pitch
+# Record + Submit your Own Pitch
+
+## Record Your Pitch
 ## It’s time to practice delivering the pitch yourself!
 1. Download the Pitch Deck from the hyperlink below
 2. Record your own delivery of the Quali story and upload the file to the Stream Channel for review [here](https://web.microsoftstream.com/channel/9face870-971b-46a4-a6dc-3ca93ad4a587)
