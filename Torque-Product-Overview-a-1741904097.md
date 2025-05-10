@@ -39,3 +39,22 @@ Learn more about Quali and how we position Torque in the market -
 * Accelerating velocity of development with self-service access.
 * Tackling software lifecycle complexity while gaining visibility and control of cost and governance.
 * Enabling automated provisioning of application centric infrastructure, at scale
+
+# Torque Product Overview
+
+Quali provides a unique, integrated, Environment Control Plane with our product, Torque.  Explore how Torque:
+1. Auto-discovers, imports and standardizes all infrastructure elements.
+2. Provides a unified Control Plane for heterogeneous infrastructure orchestration.
+3. Provides visibility into what/why/how/who is using and costs of infrastructure. 
+4. Governs and secures the provisioning of infrastructure, with just a few clicks.
+
+Click "Play" to begin the Overview.
+[Modules/Module1/Page3InlineResources/Condensed_Torque_Introduction_-_Value_Statements_-_Capabilities_and_Delivered_Value.mp4](https://canvas.instructure.com/courses/11978656/files/297666628/preview)
+
+# Torque Customer Examples
+Some of Quali's major Torque customers include: 
+* a Global Semiconductor Manufacturer
+* Central Square
+
+Click "Play" to understand how Quali helps.
+[Modules/Module1/Page4InlineResources/Torque_Customer_Examples(2).mp4](https://canvas.instructure.com/courses/11978656/files/297666633/preview)
