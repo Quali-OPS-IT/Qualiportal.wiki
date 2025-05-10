@@ -1,6 +1,6 @@
 # CentralSquare Customer Use Case Value Prop - DevOps
 
-Watch a recorded presentation by CentralSquare CTO, Adi Kavaler, in which the business's Problem was met head-on by Quali's solution and produced a desired outcome -
+Watch a recorded presentation by CentralSquare CTO, Adi Kavaler, in which the business's Problem was met head-on by Quali's solution and produced a desired outcome - https://qualiportal.s3.eu-west-1.amazonaws.com/CentralSquare_2022_Testimony_and_Use_Case_Preso_Partner_Track_2022.mp4
 
 ## The Problem
 
