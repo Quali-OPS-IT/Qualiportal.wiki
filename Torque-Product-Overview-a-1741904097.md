@@ -19,4 +19,23 @@ At the end, you'll have an opportunity to download your own copy of the latest P
 
 [Modules/Module1/Page1InlineResources/Torque_Intentions_Agenda.mp4](https://canvas.instructure.com/courses/11978656/files/297666624/preview)
 
+# Positioning + Value Prop Overview
+Click the "Play" icon to begin the overview.
+[Modules/Module1/Page2InlineResources/Condensed_Quali_s_approach_-_Torque_Value_Prop_-_Torque_Introduction(2).mp4](https://canvas.instructure.com/courses/11978656/files/297666626/preview)
 
+Learn more about Quali and how we position Torque in the market - 
+* Quali In a Snapshot
+* Quali's Positioning
+   * The Current State of Infrastructure
+   * Address Challenges of
+     * Silos + Fragmentation
+     * Cloud Operations + Costs
+     * Lack of Visibility
+     * Infrastructure Complexity
+     * Delivery Bottlenecks
+     * Lack of Agility 
+
+*  **Torque offers the Value of...**
+* Accelerating velocity of development with self-service access.
+* Tackling software lifecycle complexity while gaining visibility and control of cost and governance.
+* Enabling automated provisioning of application centric infrastructure, at scale
