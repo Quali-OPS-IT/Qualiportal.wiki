@@ -58,3 +58,47 @@ Some of Quali's major Torque customers include:
 
 Click "Play" to understand how Quali helps.
 [Modules/Module1/Page4InlineResources/Torque_Customer_Examples(2).mp4](https://canvas.instructure.com/courses/11978656/files/297666633/preview)
+
+# Torque Core Capabilities
+
+Torque solves for a number of growing challenges that today's marketplace presents business, both internally and externally.
+Some of the core capabilities Torque enables are:
+
+* Automatically discovering and importing assets
+* Modeling Infrastructure
+* Creating Blueprint Catalogs
+* Identifying and standardizing infrastructure elements
+* Cost visibility and accountability
+* Multi-Cloud / Multi-Tech
+* Tagging - OOTB + Custom
+
+Click "Play" to learn how, at a high level.
+[Modules/Module1/Page5InlineResources/torque_core_capabilities.mp4](https://canvas.instructure.com/courses/11978656/files/297666643/preview)
+
+# Download Your Own Copy of the Torque Product Overview Deck
+
+Click "Play" to review the Torque Closing Statements - 
+[Modules/Module1/Page6InlineResources/Torque_Closing_Statements.mp4](https://canvas.instructure.com/courses/11978656/files/297666647/preview)
+
+## Download your own Torque Product Overview Deck
+Click [HERE](https://canvas.instructure.com/courses/11978656/files/297666645/preview) to download the PPT file.
+
+# Additional Resources
+## What's Next? 
+Looking for a Use Case Specific presentation? We've got those too! Click back into the [Content CatalogLinks to an external site.](https://courses.quali.com/class_catalog) to enroll in any of the following courses:
+
+* DevOps Sales Use Case
+* ITOps Use Case Deep Dive
+* LaaS Sales Use Case
+
+Download additional Torque and Use Case collateral via Portal Asset Library, including baseline Sales presentations for: 
+
+* DevOps Use Case
+* ITOps Use Case
+* Continuous Test Use Case
+
+Find additional resources via Quali.com, including product demonstrations, blog posts, and more.
+
+Please reach out to [revopssupport@quali.com ](mailto:revopssupport@quali.com)with any comments, requests, or user errors.
+
+
